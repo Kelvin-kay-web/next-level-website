@@ -1,85 +1,78 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact Us - Next Level Media</title>
-    <meta name="description" content="Get in touch with Next Level Media for your graphic design needs. Contact us today for a quote or consultation.">
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact - Next Level Media</title>
+  <meta name="description" content="Reach out to Next Level Media for a quote, collaboration, or design request." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="modern.css" />
 </head>
 <body>
-    <div class="main">
-        <div class="navbar">
-            <div class="icon">
-                <h2 class="logo">NLM</h2>
-            </div>
-
-            <div class="menu">
-                <ul>
-                    <li><a href="home.html">Home</a></li>
-                    <li><a href="about.html">About</a></li>
-                    <li><a href="design.html">Design</a></li>
-                    <li><a href="services.html">Services</a></li>
-                    <li><a href="packages.html">Packages</a></li>
-                    <li><a href="contact.html">Contact</a></li>
-                </ul>
-            </div>
-
-            <div class="search">
-                <input class="srch" type="search" name="" placeholder="Type to search">
-                <a href="#"> <button class="btn">Search</button></a>
-            </div>
-        </div>
-
-        <div class="content">
-            <div class="form">
-                <h2>Contact Us</h2>
-                <form onsubmit="sendToWhatsApp(event)" method="post">
-                    <input type="text" name="name" placeholder="Enter your name" required>
-                    <input type="text" name="email" placeholder="Enter your email address" required>
-                    <input type="text" name="phone" placeholder="Enter your phone number" required>
-                    <input type="text" name="design_type" placeholder="Type of design needed" required>
-                    <input type="text" name="project_details" placeholder="Project details" required>
-                    <input type="text" name="deadline" placeholder="Deadline" required>
-                    <input type="submit" class="btnn" value="Submit">
-                </form>
-
-                <p>For inquiries, please contact us at <a href="mailto:nextlevelmediano1@gmail.com" style="color: #ff9100; font-weight: 600;">nextlevelmediano1@gmail.com</a></p>
-                <p style="margin-top: 20px; font-size: 14px;">Follow us on social media:</p>
-
-                <div class="icon" style="text-align: center; margin-top: 15px;">
-                    <a href="#" title="Facebook"><ion-icon name="logo-facebook"></ion-icon></a>
-                    <a href="#" title="Instagram"><ion-icon name="logo-instagram"></ion-icon></a>
-                    <a href="#" title="TikTok"><ion-icon name="logo-tiktok"></ion-icon></a>
-                    <a href="#" title="YouTube"><ion-icon name="logo-youtube"></ion-icon></a>
-                    <a href="#" title="LinkedIn"><ion-icon name="logo-linkedin"></ion-icon></a>
-                </div>
-            </div>
-            <div class="testimonial">
-                <h1>Testimonials & Client Success</h1>
-                <p>We take pride in the relationships we build with our clients and the satisfaction they<br> get from our work. Every project we complete is an opportunity to deliver excellence<br> and create something meaningful.</p>
-                <p>Our clients appreciate our attention to detail, creativity, and ability to turn their ideas<br> into visually appealing designs. Their feedback motivates us to keep improving and<br> continue delivering high-quality results.</p>
-            </div>
-        </div>
+  <header class="site-header">
+    <div class="container navbar">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">N</span>
+        <span>Next Level Media</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="packages.html">Packages</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a class="cta-btn" href="next-level-media-pricing-1.html">View Pricing</a>
     </div>
+  </header>
 
-    <script src="https://kit.fontawesome.com/a076d05399.js"></script>
-    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
-    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
-    <script>
-        function sendToWhatsApp(event) {
-            event.preventDefault();
-            const form = event.target;
-            const name = form.name.value;
-            const email = form.email.value;
-            const phone = form.phone.value;
-            const designType = form.design_type.value;
-            const projectDetails = form.project_details.value;
-            const deadline = form.deadline.value;
-            const message = `New Contact Form Submission:\n\nName: ${name}\nEmail: ${email}\nPhone: ${phone}\nDesign Type: ${designType}\nProject Details: ${projectDetails}\nDeadline: ${deadline}`;
-            const whatsappURL = `https://wa.me/233500502823?text=${encodeURIComponent(message)}`;
-            window.location.href = whatsappURL;
-        }
-    </script>
+  <main class="container hero">
+    <div class="hero-grid">
+      <div>
+        <div class="eyebrow">Contact</div>
+        <h1>Let’s create something <span class="highlight">worth your audience’s attention.</span></h1>
+        <p>Send a quick brief and we’ll reply with the right next step for your project.</p>
+        <div class="hero-actions">
+          <a class="cta-btn" href="https://wa.me/233500502823" target="_blank">Message on WhatsApp</a>
+          <a class="secondary-btn" href="mailto:nextlevelmediano1@gmail.com">Email us</a>
+        </div>
+      </div>
+      <div class="showcase">
+        <div class="slide is-active">
+          <img src="new (2).png" alt="Minimal workspace for client communication" />
+          <div class="slide-content">
+            <h3>Fast replies</h3>
+            <p>Clear communication and a calm, structured process from first message to final delivery.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <section class="container" style="padding-bottom: 2.5rem;">
+    <div class="grid-3">
+      <article class="card">
+        <h3>Email</h3>
+        <p>nextlevelmediano1@gmail.com</p>
+      </article>
+      <article class="card">
+        <h3>WhatsApp</h3>
+        <p>+233 50 050 2823</p>
+      </article>
+      <article class="card">
+        <h3>Ready when you are</h3>
+        <p>We respond quickly to new briefs, project ideas, and pricing requests.</p>
+      </article>
+    </div>
+  </section>
+
+  <footer class="footer container">
+    <p>We’re ready to build something sharp with you.</p>
+  </footer>
+
+  <script src="modern.js"></script>
 </body>
 </html>

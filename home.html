@@ -1,51 +1,68 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home - Next Level Media</title>
-    <meta name="description" content="Welcome to Next Level Media - Your premier destination for professional graphic design services and creative solutions.">
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home - Next Level Media</title>
+  <meta name="description" content="Next Level Media delivers futuristic branding, design, and content systems." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="modern.css" />
 </head>
 <body>
-    <div class="main">
-        <div class="marquee">
-            <p>Next Level Media - Design. Develop. Dominate</p>
-        </div>
-        <div class="navbar">
-            <div class="icon">
-                <h2 class="logo">NLM</h2>
-            </div>
-
-            <div class="menu">
-                <ul>
-                    <li><a href="home.html">Home</a></li>
-                    <li><a href="about.html">About</a></li>
-                    <li><a href="design.html">Design</a></li>
-                    <li><a href="services.html">Services</a></li>
-                    <li><a href="packages.html">Packages</a></li>
-                    <li><a href="contact.html">Contact</a></li>
-                </ul>
-            </div>
-
-            <div class="search">
-                <input class="srch" type="search" name="" placeholder="Type to search">
-                <a href="#"> <button class="btn">Search</button></a>
-            </div>
-        </div>
-
-        <div class="content">
-            <h1><span>Welcome to</span><br> Next Level <br><span>Media</span>
-            <p>Next Level Media is a creative design company focused on delivering high-quality and modern visual solutions. We specialize in graphic design, including posters, social media content, branding, and promotional materials that help businesses stand out and grow. Our goal is to bring ideas to life with creativity, style, and professionalism—taking every project to the next level.</p>
-            <p>At Next Level Media, we believe that great design is more than just colors and images. It's a powerful tool that tells a story, builds your brand identity, and connects you with your audience.</p>
-            <p>Whether you need a bold logo, an eye-catching birthday poster, or engaging social media graphics, we are committed to delivering designs that are creative, high-quality, and tailored specifically to your vision. Our goal is to help you stand out, grow your presence, and make an impact with everything we create.</p>
-
-            <button class="cn"><a href="packages.html">View Packages</a></button>
-        </div>
+  <header class="site-header">
+    <div class="container navbar">
+      <a class="brand" href="home.html">
+        <span class="brand-mark">N</span>
+        <span>Next Level Media</span>
+      </a>
+      <nav class="nav-links">
+        <a href="home.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="services.html">Services</a>
+        <a href="packages.html">Packages</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a class="cta-btn" href="next-level-media-pricing-1.html">View Pricing</a>
     </div>
+  </header>
 
-    <script src="https://kit.fontawesome.com/a076d05399.js"></script>
-    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
-    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+  <main class="container hero">
+    <div class="hero-grid">
+      <div>
+        <div class="eyebrow">Design without the clutter</div>
+        <h1>Premium branding for <span class="highlight">modern brands.</span></h1>
+        <p>We turn ideas into polished visuals, social assets, and digital experiences that feel clear, bold, and memorable.</p>
+        <div class="hero-actions">
+          <a class="cta-btn" href="contact.html">Start a project</a>
+          <a class="secondary-btn" href="services.html">See what we do</a>
+        </div>
+      </div>
+      <div class="showcase">
+        <div class="slide is-active">
+          <img src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&w=900&q=80" alt="Creative workspace" />
+          <div class="slide-content">
+            <h3>Visual systems that feel alive</h3>
+            <p>Minimal, modern, and made to stand out.</p>
+          </div>
+        </div>
+        <div class="slide">
+          <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=900&q=80" alt="Creative design layout" />
+          <div class="slide-content">
+            <h3>Creative content with impact</h3>
+            <p>Social, web, and brand visuals with a sharp edge.</p>
+          </div>
+        </div>
+        <div class="slider-dots">
+          <button class="is-active" aria-label="Show slide 1"></button>
+          <button aria-label="Show slide 2"></button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="modern.js"></script>
 </body>
 </html>
